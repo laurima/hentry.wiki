@@ -45,6 +45,8 @@ This software is made for the IIO13200 NET-ohjelmointi (web development) course 
 
 ## Architecture and used technologies
 
+Software will be coded using ASP.NET MVC 5, version control is in github. Software will be continuously deployed to Azure App Service.
+
 ## User interface
 
 ## Execution timetable
