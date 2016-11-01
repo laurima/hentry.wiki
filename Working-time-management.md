@@ -1,0 +1,23 @@
+## Sami
+
+| Date | Time (h) | Task|
+|:-:|:-:|:-:|
+| 6.10 | 1 | Initial meeting about the subject of the project |
+| 24.10 | 1 | Contacting client and discussin about the project |
+| 29.10 | 1 | First meeting about the specs |
+| 1.11 | 2 | Prioritized specs and requirement specification |
+|  |  |  |
+|  |  |  |
+| Total| 5 |
+
+## Lauri
+
+| Date | Time | Task|
+|:-:|:-:|:-:|
+| 6.10 | 1 | Initial meeting about the subject of the project |
+| 24.10 | 1 | Contacting client and discussin about the project |
+| 29.10 | 1 | First meeting about the specs |
+| 1.11 | 2 | Prioritized specs and requirement specification |
+|  |  |  |
+|  |  |  |
+| Total| 5 |
