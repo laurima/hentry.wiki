@@ -5,8 +5,8 @@
 | 6.10 | 1 | Initial meeting about the subject of the project |
 | 24.10 | 1 | Contacting client and discussin about the project |
 | 29.10 | 1 | First meeting about the specs |
-| 1.11 | 2 | Prioritized specs and requirement specification |
-|  |  |  |
+| 1.11 | 1 | Prioritized specs and requirement specification |
+| 1.11 | 1 | Azure cloud initials |
 |  |  |  |
 | Total| 5 |
 
@@ -17,7 +17,7 @@
 | 6.10 | 1 | Initial meeting about the subject of the project |
 | 24.10 | 1 | Contacting client and discussin about the project |
 | 29.10 | 1 | First meeting about the specs |
-| 1.11 | 2 | Prioritized specs and requirement specification |
-|  |  |  |
+| 1.11 | 1 | Prioritized specs and requirement specification |
+| 1.11 | 1 | Azure cloud initials |
 |  |  |  |
 | Total| 5 |
