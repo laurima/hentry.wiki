@@ -12,7 +12,7 @@
 
 ## Lauri
 
-| Date | Time | Task|
+| Date | Time (h) | Task|
 |:-:|:-:|:-:|
 | 6.10 | 1 | Initial meeting about the subject of the project |
 | 24.10 | 1 | Contacting client and discussin about the project |
