@@ -9,7 +9,6 @@ As a project leader I want to name task supervisor(s) to project so we can appro
 ## project worker
 
 As a project worker I want to make new tasks so we can split project to smaller pieces  
-As a project worker I want to make new tasks so we can split project to smaller pieces  
 As a project worker I want to make edit tasks so I can fix typos etc  
 As a project worker I want to make complete tasks so time management follows our progress  
 As a project worker I want to delete own tasks so we can make changes if needed  
