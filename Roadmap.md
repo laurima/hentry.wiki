@@ -16,7 +16,7 @@
 ## Milestone 3
 | Feature | User story |
 | ------------- |:-------------|
-| Raports |  |
+| Reports |  |
 | Supervisor |  |
 
 ## Non prioritized milestones
