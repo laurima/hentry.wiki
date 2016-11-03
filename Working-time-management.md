@@ -7,7 +7,7 @@
 | 29.10 | 1 | First meeting about the specs |
 | 1.11 | 1 | Prioritized specs and requirement specification |
 | 1.11 | 1 | Azure cloud setup |
-| 3.11 | 1 | Azure cloud setup, initial project, continous deployment |
+| 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 |  |  |  |
 | Total| 5 |
 
@@ -20,6 +20,6 @@
 | 29.10 | 1 | First meeting about the specs |
 | 1.11 | 1 | Prioritized specs and requirement specification |
 | 1.11 | 1 | Azure cloud setup|
-| 3.11 | 1 | Azure cloud setup, initial project, continous deployment |
+| 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 |  |  |  |
 | Total| 5 |
