@@ -8,6 +8,7 @@
 | 1.11 | 1 | Prioritized specs and requirement specification |
 | 1.11 | 1 | Azure cloud setup |
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
+| 3.11 | 1 | Database connection |
 |  |  |  |
 | Total| 5 |
 
@@ -21,5 +22,6 @@
 | 1.11 | 1 | Prioritized specs and requirement specification |
 | 1.11 | 1 | Azure cloud setup|
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
+| 3.11 | 1 | Database connection |
 |  |  |  |
 | Total| 5 |
