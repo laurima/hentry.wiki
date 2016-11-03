@@ -10,7 +10,7 @@
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
 |  |  |  |
-| Total| 5 |
+| Total| 8 |
 
 ## Lauri
 
@@ -24,4 +24,4 @@
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
 |  |  |  |
-| Total| 5 |
+| Total| 8 |
