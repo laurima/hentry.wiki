@@ -39,12 +39,12 @@ This software is made for the IIO13200 NET-ohjelmointi (web development) course 
 
 ## Short product description
 
-Hentry is made for easy time management of project. Its main feature is project based and task driven working time logging.  
+Hentry is made for easy time management of project. Its main feature is project based and task driven working time logging.
 Ongoing projects can be visualized to get clear view of how much time has been taken and how much is left. And when project is closing ready reports can be printed out.
 
 ## Customer profile
 
-Hentry is made for small to medium teams whose work is project based. Hentry is available to any device (but not optimized to) through web interface.  
+Hentry is made for small to medium de-centralized agile teams whose work is project based. Hentry is available to any device (but not optimized to) through web interface.
 Users of Hentry approve its minimalistic take on user interface and appreciate less is more mentality on features.
 
 ## Features
