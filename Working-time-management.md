@@ -9,8 +9,9 @@
 | 1.11 | 1 | Azure cloud setup |
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
+| 10.11 | 2 | Database design, UI design |
 |  |  |  |
-| Total| 8 |
+| Total| 10 |
 
 ## Lauri
 
@@ -23,5 +24,6 @@
 | 1.11 | 1 | Azure cloud setup|
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
+| 10.11 | 2 | Database design, UI design |
 |  |  |  |
-| Total| 8 |
+| Total| 10 |
