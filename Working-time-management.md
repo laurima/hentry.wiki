@@ -25,5 +25,7 @@
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
 | 10.11 | 2 | Database design, UI design |
+| 13.11 | 1 | Designing and creating database table statements |
+| 16.11 | 1 | Creating database table statements and deploying them |
 |  |  |  |
-| Total| 10 |
+| Total| 12 |
