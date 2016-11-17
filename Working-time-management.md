@@ -12,8 +12,10 @@
 | 10.11 | 2 | Database design, UI design |
 | 13.11 | 1 | Designing and creating database table statements |
 | 16.11 | 1 | Creating database table statements and deploying them |
+| 16.11 | 0,5 | Learning MVC |
+| 17.11 | 1 | Learning MVC |
 |  |  |  |
-| Total| 12 |
+| Total| 13,5 |
 
 ## Lauri
 
