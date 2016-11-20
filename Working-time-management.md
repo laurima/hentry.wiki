@@ -14,8 +14,10 @@
 | 16.11 | 1 | Creating database table statements and deploying them |
 | 16.11 | 0,5 | Learning MVC |
 | 17.11 | 1 | Learning MVC |
+| 18.11 | 3 | Learning Entity Framework |
+| 20.11 | 1 | Learning Entity Framework |
 |  |  |  |
-| Total| 13,5 |
+| Total| 17,5 |
 
 ## Lauri
 
