@@ -16,8 +16,9 @@
 | 17.11 | 1 | Learning MVC |
 | 18.11 | 3 | Learning Entity Framework |
 | 20.11 | 1 | Learning Entity Framework |
+| 21.11 | 2 | Creating models from database, adding controllers and views for them |
 |  |  |  |
-| Total| 17,5 |
+| Total| 19,5 |
 
 ## Lauri
 
