@@ -1,7 +1,7 @@
 ## Table creation statements
 
 ```
-create table tbl_project (
+create table project (
 	id int auto_increment not null,
     identifier varchar(10),
     name varchar(50) not null,
@@ -17,7 +17,7 @@ create table tbl_project (
     unique key `name_unique` (name) 
 ) engine=innodb;
 
-create table tbl_status (
+create table status (
 	id int auto_increment not null,
     status varchar(50) not null,
     primary key (id),
@@ -25,7 +25,7 @@ create table tbl_status (
     unique key `id_status` (status)
 ) engine=innodb;
 
-create table tbl_user (
+create table user (
 	id int auto_increment not null,
     email varchar(50) not null,
     pass varchar(50) not null,
@@ -39,52 +39,52 @@ create table tbl_user (
     unique key `email_unique` (email)
 ) engine=innodb;
 
-create table tbl_admin (
+create table admin (
 	id int auto_increment not null,
     user int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_admin_user` foreign key (user)
-    references tbl_user(id)
+    references user(id)
 ) engine=innodb;
 
-create table tbl_projectmanager (
+create table projectmanager (
 	id int auto_increment not null,
     user int not null,
     project int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_projectmanager_user` foreign key (user)
-    references tbl_user(id),
+    references user(id),
     constraint `fk_projectmanager_project` foreign key (project)
-    references tbl_project(id)
+    references project(id)
 ) engine=innodb;
 
-create table tbl_approver (
+create table approver (
 	id int auto_increment not null,
     user int not null,
     project int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_approver_user` foreign key (user)
-    references tbl_user(id),
+    references user(id),
     constraint `fk_approver_project` foreign key (project)
-    references tbl_project(id)
+    references project(id)
 ) engine=innodb;
 
-create table tbl_projectworker (
+create table projectworker (
 	id int auto_increment not null,
     user int not null,
     project int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_projectworker_user` foreign key (user)
-    references tbl_user(id),
+    references user(id),
     constraint `fk_projectworker_project` foreign key (project)
-    references tbl_project(id)
+    references project(id)
 ) engine=innodb;
 
-create table tbl_task (
+create table task (
 	id int auto_increment not null,
     name varchar(50) not null,
     creator int not null,
@@ -99,22 +99,22 @@ create table tbl_task (
     primary key (id),
     unique key `id_unique` (id),
     constraint `fk_task_creator` foreign key (creator)
-    references tbl_user(id),
+    references user(id),
     constraint `fk_task_project` foreign key (project)
-    references tbl_project(id),
+    references project(id),
     constraint `fk_task_status` foreign key (status)
-    references tbl_status(id)
+    references status(id)
 ) engine=innodb;
 
-create table tbl_assignee (
+create table assignee (
 	id int auto_increment not null,
     user int not null,
     task int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_assignee_user` foreign key (user)
-    references tbl_user(id),
+    references user(id),
     constraint `fk_assignee_task` foreign key (task)
-    references tbl_task(id)
+    references task(id)
 ) engine=innodb;
 ```
