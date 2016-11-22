@@ -19,8 +19,9 @@
 | 21.11 | 2 | Creating models from database, adding controllers and views for them |
 | 21.11 | 0,5 | Changing database values from datetime to date |
 | 22.11 | 2 | Working on Mysql <-> .Net decimal conversion problem, editing views |
+| 22.11 | 2 | Fixed budget/decimal problem |
 |  |  |  |
-| Total| 22 |
+| Total| 24 |
 
 ## Lauri
 
