@@ -38,5 +38,7 @@
 | 3.11 | 2 | Azure cloud setup, initial project, continous deployment |
 | 3.11 | 1 | Database connection |
 | 10.11 | 2 | Database design, UI design |
+| 17.11 | 3 | Prototype on ninjamock |
+| 23.11 | 1 | Updating requirement specification |
 |  |  |  |
-| Total| 10 |
+| Total| 14 |

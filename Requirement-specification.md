@@ -61,6 +61,12 @@ Users of Hentry approve its minimalistic take on user interface and appreciate l
 
 ## Architecture and used technologies
 
-Software will be coded using ASP.NET MVC 5, version control is in github. Software will be continuously deployed to Azure App Service.
+Software will be coded using ASP.NET MVC 5, version control is in github. Software will be continuously deployed to Azure App Service.  
+There will also be unit tests done for the software for the IIO123000 testing course.  
+Master branch from github is deployed to [http://hentry.azurewebsites.net/](http://hentry.azurewebsites.net/)
+
 
 ## User interface
+
+### Prototype
+First prototype of UI is made with Ninjamock. [Link to prototype](https://ninjamock.com/s/X71HG)
