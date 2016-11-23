@@ -24,7 +24,7 @@
 | 23.11 | 1 | Working with validations |
 | 23.11 | 1 | Working with validations, hiding creation and modify dates from project create and edit views |
 |  |  |  |
-| Total| 26 |
+| Total| 27 |
 
 ## Lauri
 
