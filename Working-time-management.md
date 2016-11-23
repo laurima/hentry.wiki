@@ -22,6 +22,7 @@
 | 22.11 | 2 | Fixed budget/decimal problem |
 | 22.11 | 1 | Working with validations |
 | 23.11 | 1 | Working with validations |
+| 23.11 | 1 | Working with validations, hiding creation and modify dates from project create and edit views |
 |  |  |  |
 | Total| 26 |
 
