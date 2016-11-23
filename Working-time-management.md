@@ -23,8 +23,9 @@
 | 22.11 | 1 | Working with validations |
 | 23.11 | 1 | Working with validations |
 | 23.11 | 1 | Working with validations, hiding creation and modify dates from project create and edit views |
+| 23.11 | 1 | Fixed bug where created date updated with other infos |
 |  |  |  |
-| Total| 27 |
+| Total| 28 |
 
 ## Lauri
 
