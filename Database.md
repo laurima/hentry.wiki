@@ -2,11 +2,11 @@
 
 ```
 create table project (
-	id int auto_increment not null,
+    id int auto_increment not null,
     identifier varchar(10),
     name varchar(50) not null,
     info varchar(250),
-    budget decimal(14, 2) unsigned,
+    budget decimal(14, 2),
     start_date date not null,
     end_date date not null,
     created datetime not null,
@@ -18,76 +18,62 @@ create table project (
 ) engine=innodb;
 
 create table status (
-	id int auto_increment not null,
-    status varchar(50) not null,
+    id int auto_increment not null,
+    status varchar(128) not null,
     primary key (id),
     unique key `id_unique` (id),
     unique key `id_status` (status)
 ) engine=innodb;
 
-create table user (
-	id int auto_increment not null,
-    email varchar(50) not null,
-    pass varchar(50) not null,
-    salt varchar(50) not null,
-    fname varchar(50) not null,
-    lname varchar(50) not null,
-    created datetime not null,
-    modified datetime not null,
-    primary key (id),
-    unique key `id_unique` (id),
-    unique key `email_unique` (email)
-) engine=innodb;
-
 create table admin (
-	id int auto_increment not null,
-    user int not null,
+    id int auto_increment not null,
+    user varchar(128) not null,
     created datetime not null,
     primary key (id),
-    constraint `fk_admin_user` foreign key (user)
-    references user(id)
+    constraint `fk_admin_aspnetusers` foreign key (user)
+    references aspnetusers(Id)
 ) engine=innodb;
 
 create table projectmanager (
-	id int auto_increment not null,
-    user int not null,
+    id int auto_increment not null,
+    user varchar(128) not null,
     project int not null,
     created datetime not null,
     primary key (id),
     constraint `fk_projectmanager_user` foreign key (user)
-    references user(id),
+    references aspnetusers(Id),
     constraint `fk_projectmanager_project` foreign key (project)
     references project(id)
 ) engine=innodb;
 
 create table approver (
-	id int auto_increment not null,
-    user int not null,
+    id int auto_increment not null,
+    user varchar(128) not null,
     project int not null,
     created datetime not null,
     primary key (id),
-    constraint `fk_approver_user` foreign key (user)
-    references user(id),
+    constraint `fk_approver_aspnetusers` foreign key (user)
+    references aspnetusers(Id),
     constraint `fk_approver_project` foreign key (project)
     references project(id)
 ) engine=innodb;
 
 create table projectworker (
-	id int auto_increment not null,
-    user int not null,
+    id int auto_increment not null,
+    user varchar(128) not null,
     project int not null,
     created datetime not null,
     primary key (id),
-    constraint `fk_projectworker_user` foreign key (user)
-    references user(id),
+    constraint `fk_projectworker_aspnetusers` foreign key (user)
+    references aspnetusers(Id),
     constraint `fk_projectworker_project` foreign key (project)
     references project(id)
 ) engine=innodb;
 
 create table task (
-	id int auto_increment not null,
+    id int auto_increment not null,
     name varchar(50) not null,
-    creator int not null,
+    creator varchar(128) not null,
     project int not null,
     status int not null,
     estimate_work int unsigned,
@@ -98,8 +84,8 @@ create table task (
     modified datetime not null,
     primary key (id),
     unique key `id_unique` (id),
-    constraint `fk_task_creator` foreign key (creator)
-    references user(id),
+    constraint `fk_task_aspnetusers` foreign key (creator)
+    references aspnetusers(Id),
     constraint `fk_task_project` foreign key (project)
     references project(id),
     constraint `fk_task_status` foreign key (status)
@@ -107,14 +93,15 @@ create table task (
 ) engine=innodb;
 
 create table assignee (
-	id int auto_increment not null,
-    user int not null,
+    id int auto_increment not null,
+    user varchar(128) not null,
     task int not null,
     created datetime not null,
     primary key (id),
-    constraint `fk_assignee_user` foreign key (user)
-    references user(id),
+    constraint `fk_assignee_aspnetusers` foreign key (user)
+    references aspnetusers(Id),
     constraint `fk_assignee_task` foreign key (task)
     references task(id)
 ) engine=innodb;
+
 ```
