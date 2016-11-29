@@ -25,8 +25,9 @@
 | 23.11 | 1 | Working with validations, hiding creation and modify dates from project create and edit views |
 | 23.11 | 1 | Fixed bug where created date updated with other infos |
 | 23.11 | 2 | Added linking from projects to tasks, random modifications to views |
+| 29.11 | 6 | Rebuilding models, adding support for Ado.Net MVC account loginsystem |
 |  |  |  |
-| Total| 30 |
+| Total| 36 |
 
 ## Lauri
 
