@@ -28,8 +28,9 @@
 | 29.11 | 6 | Rebuilding models, adding support for Ado.Net MVC account loginsystem |
 | 1.12 | 4 | Trying to get role/authorization work |
 | 3.12 | 2 | Added custom role provider for authorization |
+| 4.12 | 1 | Added basic authorization to task view, made some modifications to UI |
 |  |  |  |
-| Total| 42 |
+| Total| 43 |
 
 ## Lauri
 
