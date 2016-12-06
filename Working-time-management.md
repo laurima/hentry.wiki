@@ -29,8 +29,10 @@
 | 1.12 | 4 | Trying to get role/authorization work |
 | 3.12 | 2 | Added custom role provider for authorization |
 | 4.12 | 1 | Added basic authorization to task view, made some modifications to UI |
+| 5.12 | 1 | Planning role management |
+| 6.12 | 3 | Learning unit testing in ado.net mvc project |
 |  |  |  |
-| Total| 43 |
+| Total| 47 |
 
 ## Lauri
 
