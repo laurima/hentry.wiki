@@ -31,8 +31,10 @@
 | 4.12 | 1 | Added basic authorization to task view, made some modifications to UI |
 | 5.12 | 1 | Planning role management |
 | 6.12 | 3 | Learning unit testing in ado.net mvc project |
+| 7.12 | 3 | Adding selenium and unit testing |
+| 7.12 | 1 | Fixing UI |
 |  |  |  |
-| Total| 47 |
+| Total| 51 |
 
 ## Lauri
 
