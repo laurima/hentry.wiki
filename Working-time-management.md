@@ -33,8 +33,9 @@
 | 6.12 | 3 | Learning unit testing in ado.net mvc project |
 | 7.12 | 3 | Adding selenium and unit testing |
 | 7.12 | 1 | Fixing UI |
+| 7.12 | 1 | Powerpoint slides |
 |  |  |  |
-| Total| 51 |
+| Total| 52 |
 
 ## Lauri
 
