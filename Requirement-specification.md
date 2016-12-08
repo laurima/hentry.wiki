@@ -69,4 +69,4 @@ Master branch from github is deployed to [http://hentry.azurewebsites.net/](http
 ## User interface
 
 ### Prototype
-First prototype of UI is made with Ninjamock. [Link to prototype](https://ninjamock.com/s/X71HG)
+First prototype of UI is made with Ninjamock. [Link to mockup](https://ninjamock.com/s/X71HG)
