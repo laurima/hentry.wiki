@@ -51,5 +51,8 @@
 | 10.11 | 2 | Database design, UI design |
 | 17.11 | 3 | Prototype on ninjamock |
 | 23.11 | 1 | Updating requirement specification |
+| 5.12 | 6 | Azure architecture |
+| 6.12 | 4 | End documentation |
+| 6.12 | 7 | Azure demo, slides and end documentation |
 |  |  |  |
-| Total| 14 |
+| Total| 31 |
